@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lanchonete-portal-3124.onrender.com/sitemap.xml
